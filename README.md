@@ -272,3 +272,14 @@ The tests cover default output length, custom lengths, disabled character sets, 
 - Keep generated passwords out of examples, screenshots, logs, and issue comments.
 - Add or update smoke tests when changing CLI parsing, validation, password generation, or output behavior.
 - Update the validation contract and review checklist when changing safety-sensitive CLI behavior.
+
+---
+
+## Support this project
+
+If this project is useful to you, you can help support its continued development:
+
+<p align="center">
+  <a href="https://asimawdah.gumroad.com/l/vdyijs"><img src="https://img.shields.io/badge/☕_One--time_support-$5%2B-FFDD00?style=for-the-badge&logo=buymeacoffee&logoColor=000000" alt="One-time support — $5+" /></a>
+  <a href="https://asimawdah.gumroad.com/l/qfngwe"><img src="https://img.shields.io/badge/♥_Monthly_support-$5%2B-EA4AAA?style=for-the-badge" alt="Monthly support — $5+" /></a>
+</p>
